@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+        body {
+            background: black;
+        }
+
+        .contact-card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            margin-bottom: 20px;
+
+        }
+
+        .map-container {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: white;
+        }
+        .modal-body{
+            align-items: center;
+            justify-content: center;
+            justify-items: center;
+            align-content: center;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-secondary">
+        <nav class="navbar bg-body-socandary">
+            <div class="container-fluid bg-body-secondary">
+                <a class="navbar-brand bg-body-secondary " href="#">
+                    <img src="https://images.seeklogo.com/logo-png/15/1/volkswagen-logo-png_seeklogo-150527.png"
+                        alt="Logo" width="35" height="34" class="d-inline-block align-text-top">
+                    <b>VOLKSWAGEN</b>
+                </a>
+            </div>
+        </nav>
+        <div class="container-fluid">
+            <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="contact.html">CONTACT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">ABOUT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="group.html">GROUP</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="landing.html">HOME</a>
+                    </li>
+
+                    <!-- <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+                    </li> -->
+                </ul>
+                <div class="endbuttons">
+                    <!-- <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+
+                    </form> -->
+                    <!-- Button trigger modal -->
+                    <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                        <img src="./WhatsApp Image 2025-08-04 at 10.36.39_bae84a1c.jpg" alt=""
+                            style="width: 40px;height: 40px; border-radius: 50%;">
+                    </button>
+
+                    <!-- Modal -->
+                    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5" id="exampleModalLabel">details</h1>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body" >
+                                    <img src="./WhatsApp Image 2025-08-04 at 10.36.39_bae84a1c.jpg" alt=""
+                                        style="width: 50px;height: 50px; border-radius: 50%;"> <br>
+                                    Lisan Al Haque <br>
+                                    lisanop4444@gmail.com <br>
+                                    ph no.7356155224 <br>
+
+                                </div>
+                                <div class="modal-footer">
+                                    <!-- <button type="button" class="btn btn-secondary"
+                                        data-bs-dismiss="modal">Close</button> -->
+                                    <a href="index.html" class="btn btn-primary btn-lg">
+                                        logout
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </nav>
+    <h2 class="text-center mb-4" style="margin-top: 10px;">Contact Us</h2>
+    <!-- Location Map -->
+    <h4 class="container" style="color: white;">LOCATION</h4>
+    <div class="container py-5 d-flex " style="gap: 80px;">
+        <div class="col-md-7">
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3916.1555204235606!2d76.10660462457786!3d11.02695600452363!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sVolkswagen%20Malappuram!5e0!3m2!1sen!2sin!4v1755447579211!5m2!1sen!2sin"
+                    width="755" height="470" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+        <!-- Contact Details -->
+
+
+        <form style="background-color: white ; padding: 40px; border-radius: 10px; ">
+            <div class="mb-3">
+                <h5>Cantact Details Please</h5>
+                <label for="exampleInputEmail1" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+            </div>
+             <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Name</label>
+                <input type="name" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+               
+            </div>
+             <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">Contact Number</label>
+                <input type="number" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputPassword1" class="form-label">Password</label>
+                <input type="password" class="form-control" id="exampleInputPassword1">
+            </div>
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                <label class="form-check-label" for="exampleCheck1">Check me out</label>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+    <br><br><br>
+    <footer class="bg-dark text-light text-center text-lg-start mt-auto">
+        <div class="container p-4">
+            <div class="row">
+                <!-- About Section -->
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase">About</h5>
+                    <p>
+                        this is a simple website of volkswagen group and its cars which show the companies included in
+                        volkswagen group
+                    </p>
+                </div>
+
+                <!-- Links Section -->
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase">Quick Links</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">About</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Services</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Section -->
+                <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
+                    <h5 class="text-uppercase">Contact</h5>
+                    <p>Email: example@email.com</p>
+                    <p>Phone: +91 98765 43210</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="text-center p-3 bg-secondary">
+            © 2025 MyWebsite. All Rights Reserved.
+        </div>
+    </footer>
+  
+
+
+    </div>
+    </div>
+</body>
+
+</html>
